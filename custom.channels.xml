@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="mi.tv" site_id="cl#canal-13-c" lang="es" xmltv_id="13C.cl@SD">13C</channel>
+  <channel site="mi.tv" site_id="cl#tvn-24-h" lang="es" xmltv_id="24Horas.cl@SD">24 Horas</channel>
+  <channel site="mi.tv" site_id="ar#a-e-mundo" lang="es" xmltv_id="AELatinAmerica.us@South">A&amp;E</channel>
+  <channel site="mi.tv" site_id="ar#amc" lang="es" xmltv_id="AMCLatinAmerica.us@SD">AMC</channel>
+  <channel site="siba.com.co" site_id="384" lang="es" xmltv_id="AXNLatinAmerica.us@Andes">AXN</channel>
+  <channel site="mi.tv" site_id="ar#animal-planet" lang="es" xmltv_id="AnimalPlanetLatinAmerica.us@SD">Animal Planet</channel>
+  <channel site="mi.tv" site_id="ar#a3cine" lang="es" xmltv_id="Atrescine.es@SD">Atrescine</channel>
+  <channel site="mi.tv" site_id="ar#atreseries" lang="es" xmltv_id="Atreseries.es@SD">Atreseries</channel>
+  <channel site="mi.tv" site_id="ar#babytv" lang="es" xmltv_id="BabyTV.uk@UK">BabyTV</channel>
+  <channel site="mi.tv" site_id="ar#c5n" lang="es" xmltv_id="C5N.ar@SD">C5N</channel>
+  <channel site="gatotv.com" site_id="cnn_chile" lang="es" xmltv_id="CNNChile.cl@SD">Canal CNN Chile</channel>
+  <channel site="mi.tv" site_id="ar#cnn-en-espanol" lang="es" xmltv_id="CNNenEspanol.us@SD">CNN en Español</channel>
+  <channel site="siba.com.co" site_id="401" lang="es" xmltv_id="Canal1.co@SD">CANAL 1</channel>
+  <channel site="mi.tv" site_id="cl#canal-13" lang="es" xmltv_id="Canal13.cl@SD">Canal 13</channel>
+  <channel site="siba.com.co" site_id="393" lang="es" xmltv_id="CanalCapital.co@SD">CANAL CAPITAL</channel>
+  <channel site="siba.com.co" site_id="399" lang="es" xmltv_id="CanalRCN.co@SD">CANAL RCN</channel>
+  <channel site="siba.com.co" site_id="394" lang="es" xmltv_id="CaracolTV.co@SD">CANAL CARACOL</channel>
+  <channel site="mi.tv" site_id="ar#cartoon-network" lang="es" xmltv_id="CartoonNetworkLatinAmerica.us@SouthAtlantic">Cartoon Network</channel>
+  <channel site="mi.tv" site_id="cl#boomerang-cartoon" lang="es" xmltv_id="CartoonitoLatinAmerica.us@SD">Cartoonito</channel>
+  <channel site="mi.tv" site_id="cl#chilevision" lang="es" xmltv_id="ChileVision.cl@SD">Chilevisión</channel>
+  <channel site="mi.tv" site_id="ar#cine-latino" lang="es" xmltv_id="CineLatino.mx@SD">Cinelatino</channel>
+  <channel site="mi.tv" site_id="ar#cinecanal" lang="es" xmltv_id="Cinecanal.us@Panregional">Cinecanal</channel>
+  <channel site="mi.tv" site_id="ar#cinemax" lang="es" xmltv_id="CinemaxLatinAmerica.us@SD">Cinemax</channel>
+  <channel site="mi.tv" site_id="pe#citytv" lang="es" xmltv_id="CitytvBogota.co@SD">Citytv</channel>
+  <channel site="mi.tv" site_id="ar#comedy-central" lang="es" xmltv_id="ComedyCentralLatinAmerica.us@Panregional">Comedy Central</channel>
+  <channel site="mi.tv" site_id="ar#dhe" lang="es" xmltv_id="DHE.us@SD">DHE</channel>
+  <channel site="mi.tv" site_id="ar#de-pelicula" lang="es" xmltv_id="DePeliculaLatinAmerica.mx@SD">De Película</channel>
+  <channel site="mi.tv" site_id="ar#discovery" lang="es" xmltv_id="DiscoveryChannelLatinAmerica.us@South">Discovery Channel</channel>
+  <channel site="mi.tv" site_id="ar#discovery-home-and-health" lang="es" xmltv_id="DiscoveryHomeHealthLatinAmerica.mx@South">Discovery Home &amp; Health</channel>
+  <channel site="mi.tv" site_id="ar#discovery-kids" lang="es" xmltv_id="DiscoveryKidsLatinAmerica.us@Panregional">Discovery Kids</channel>
+  <channel site="mi.tv" site_id="ar#discovery-science" lang="es" xmltv_id="DiscoveryScienceLatinAmerica.us@SD">Discovery Science</channel>
+  <channel site="mi.tv" site_id="ar#discovery-hd-theater" lang="es" xmltv_id="DiscoveryTheaterLatinAmerica.us@SD">Discovery Theater</channel>
+  <channel site="mi.tv" site_id="ar#discovery-turbo" lang="es" xmltv_id="DiscoveryTurboLatinAmerica.us@Panregional">Discovery Turbo</channel>
+  <channel site="mi.tv" site_id="ar#discovery-world-hd" lang="es" xmltv_id="DiscoveryWorld.us@LatinAmerica">Discovery World</channel>
+  <channel site="mi.tv" site_id="ar#disney" lang="es" xmltv_id="DisneyChannelLatinAmerica.ar@South">Disney Channel</channel>
+  <channel site="mi.tv" site_id="ar#entertainment" lang="es" xmltv_id="ELatinAmerica.us@Andes">E!</channel>
+  <channel site="mi.tv" site_id="cl#espn-2" lang="es" xmltv_id="ESPN2LatinAmerica.us@Chile">ESPN 2</channel>
+  <channel site="gatotv.com" site_id="espn_3_sur" lang="es" xmltv_id="ESPN3LatinAmerica.us@South">Canal ESPN 3 (Sur)</channel>
+  <channel site="mi.tv" site_id="ar#fox-sports-premium" lang="es" xmltv_id="ESPNPremium.ar@SD">FOX Sports Premium</channel>
+  <channel site="mi.tv" site_id="cl#etc-tv" lang="es" xmltv_id="ETCTV.cl@SD">ETC TV</channel>
+  <channel site="mi.tv" site_id="ar#el-gourmet" lang="es" xmltv_id="ElGourmet.ar@South">El Gourmet</channel>
+  <channel site="mi.tv" site_id="ar#el-trece" lang="es" xmltv_id="ElTrece.ar@SD">Canal 13</channel>
+  <channel site="mi.tv" site_id="ar#fx" lang="es" xmltv_id="FXLatinAmerica.us@South">FX</channel>
+  <channel site="mi.tv" site_id="ar#film-arts" lang="es" xmltv_id="FilmArts.ar@Panregional">film&amp;arts</channel>
+  <channel site="siba.com.co" site_id="701" lang="es" xmltv_id="FoxSports2LatinAmerica.us@South">ESPN 7</channel>
+  <channel site="mi.tv" site_id="ar#fox-sports-3" lang="es" xmltv_id="FoxSports3LatinAmerica.us@Panregional">FOX Sports 3</channel>
+  <channel site="mi.tv" site_id="ar#golden" lang="es" xmltv_id="Golden.mx@Panregional">Golden</channel>
+  <channel site="mi.tv" site_id="ar#golden-edge" lang="es" xmltv_id="GoldenEdge.mx@Panregional">Golden Edge</channel>
+  <channel site="gatotv.com" site_id="golden_premier" lang="es" xmltv_id="GoldenPremier.mx@SD">Canal Golden Premier</channel>
+  <channel site="mi.tv" site_id="ar#hbo-2" lang="es" xmltv_id="HBO2LatinAmerica.us@SD">HBO 2</channel>
+  <channel site="mi.tv" site_id="ar#hbo-family" lang="es" xmltv_id="HBOFamilyLatinAmerica.us@SD">HBO Family</channel>
+  <channel site="mi.tv" site_id="ar#max" lang="es" xmltv_id="HBOMundiLatinAmerica.us@SD">HBO Mundi</channel>
+  <channel site="mi.tv" site_id="ar#hbo-plus-panamericano-hd" lang="es" xmltv_id="HBOPlusLatinAmerica.us@SD">HBO Plus (Panamericano HD)</channel>
+  <channel site="mi.tv" site_id="ar#max-up" lang="es" xmltv_id="HBOPopLatinAmerica.us@SD">HBO Pop</channel>
+  <channel site="mi.tv" site_id="ar#hbo-signature" lang="es" xmltv_id="HBOSignatureLatinAmerica.us@SD">HBO Signature</channel>
+  <channel site="mi.tv" site_id="ar#max-prime" lang="es" xmltv_id="HBOXtremeLatinAmerica.us@SD">HBO Xtreme</channel>
+  <channel site="mi.tv" site_id="ar#htv" lang="es" xmltv_id="HTV.us@SD">HTV</channel>
+  <channel site="mi.tv" site_id="ar#h2" lang="es" xmltv_id="History2LatinAmerica.us@Panregional">History 2</channel>
+  <channel site="mi.tv" site_id="ar#history" lang="es" xmltv_id="HistoryLatinAmerica.us@South">History</channel>
+  <channel site="mi.tv" site_id="ar#hola-tv" lang="es" xmltv_id="HolaTVLatinAmerica.us@SD">Hola TV</channel>
+  <channel site="mi.tv" site_id="ar#i-sat" lang="es" xmltv_id="ISat.ar@South">I-SAT</channel>
+  <channel site="mi.tv" site_id="ar#investigation-discovery" lang="es" xmltv_id="InvestigationDiscoveryLatinAmerica.us@South">Investigation Discovery</channel>
+  <channel site="mi.tv" site_id="ar#la-nacion" lang="es" xmltv_id="LaNacionPlus.ar@SD">LN+</channel>
+  <channel site="mi.tv" site_id="cl#la-red" lang="es" xmltv_id="LaRed.cl@SD">La Red</channel>
+  <channel site="mi.tv" site_id="ar#canal-de-las-estrellas" lang="es" xmltv_id="LasEstrellasLatinAmerica.mx@SD">Las Estrellas</channel>
+  <channel site="mi.tv" site_id="ar#lifetime" lang="es" xmltv_id="LifetimeLatinAmerica.us@Panregional">Lifetime</channel>
+  <channel site="mi.tv" site_id="ar#mtv" lang="es" xmltv_id="MTVLatinAmerica.us@Panregional">MTV</channel>
+  <channel site="mi.tv" site_id="cl#mega" lang="es" xmltv_id="Mega.cl@SD">Mega</channel>
+  <channel site="mi.tv" site_id="ar#nat-geo-kids" lang="es" xmltv_id="NatGeoKidsLatinAmerica.us@Panregional">Nat Geo Kids</channel>
+  <channel site="siba.com.co" site_id="550" lang="es" xmltv_id="NationalGeographicLatinAmerica.us@Panregional">NATIONAL GEOGRAPHIC</channel>
+  <channel site="mi.tv" site_id="ar#nick-jr" lang="es" xmltv_id="NickJrLatinAmerica.us@South">Nick Jr.</channel>
+  <channel site="mi.tv" site_id="ar#nickelodeon" lang="es" xmltv_id="NickelodeonLatinAmerica.us@Panregional">Nick</channel>
+  <channel site="mi.tv" site_id="ar#paramount-channel" lang="es" xmltv_id="ParamountNetworkLatinAmerica.us@Panregional">Paramount Network</channel>
+  <channel site="mi.tv" site_id="ar#pasiones" lang="es" xmltv_id="PasionesLatinAmerica.us@SD">Pasiones</channel>
+  <channel site="mi.tv" site_id="cl#rec-tv" lang="es" xmltv_id="RecTV.cl@SD">REC TV</channel>
+  <channel site="mi.tv" site_id="ar#sony" lang="es" xmltv_id="SonyChannelAndes.us@SD">Sony</channel>
+  <channel site="mi.tv" site_id="ar#space" lang="es" xmltv_id="Space.ar@Panregional">Space</channel>
+  <channel site="mi.tv" site_id="ar#fox" lang="es" xmltv_id="StarChannelLatinAmerica.us@South">Star Channel</channel>
+  <channel site="mi.tv" site_id="ar#studio-universal" lang="es" xmltv_id="StudioUniversalLatinAmerica.us@South">Studio Universal</channel>
+  <channel site="reportv.com.ar" site_id="771" lang="es" xmltv_id="SunChannel.ve@SD">SUN CHANNEL</channel>
+  <channel site="mi.tv" site_id="ar#discovery-tlc" lang="es" xmltv_id="TLCLatinAmerica.us@South">TLC</channel>
+  <channel site="mi.tv" site_id="ar#tnt" lang="es" xmltv_id="TNTLatinAmerica.us@South">TNT</channel>
+  <channel site="mi.tv" site_id="ar#tnt-series" lang="es" xmltv_id="TNTSeriesLatinAmerica.us@South">TNT Series</channel>
+  <channel site="mi.tv" site_id="ar#tnt-sports" lang="es" xmltv_id="TNTSports.ar@HD">TNT Sports</channel>
+  <channel site="mi.tv" site_id="ar#canal-7-capital" lang="es" xmltv_id="TVPublica.ar@SD">TV Pública</channel>
+  <channel site="mi.tv" site_id="ar#telehit-lat" lang="es" xmltv_id="TeleHit.mx@SD">Telehit</channel>
+  <channel site="siba.com.co" site_id="580" lang="es" xmltv_id="Teleantioquia.co@SD">TELEANTIOQUIA</channel>
+  <channel site="mi.tv" site_id="ar#telesur" lang="es" xmltv_id="Telesur.ve@SD">teleSUR</channel>
+  <channel site="mi.tv" site_id="cl#teletrak" lang="es" xmltv_id="TeletrakTV.cl@SD">Teletrak</channel>
+  <channel site="mi.tv" site_id="ar#tlnovelas" lang="es" xmltv_id="TlnovelasLatinAmerica.mx@SD">TLNovelas</channel>
+  <channel site="mi.tv" site_id="ar#tooncast" lang="es" xmltv_id="Tooncast.us@SD">Tooncast</channel>
+  <channel site="mi.tv" site_id="ar#universal-channel" lang="es" xmltv_id="UniversalTVLatinAmerica.us@South">Universal TV</channel>
+  <channel site="mi.tv" site_id="cl#via-x" lang="es" xmltv_id="ViaX.cl@SD">Vía X</channel>
+  <channel site="mi.tv" site_id="ar#warner-channel" lang="es" xmltv_id="WarnerChannel.us@South">Warner Channel</channel>
+  <channel site="siba.com.co" site_id="828" lang="es" xmltv_id="WinSports.co@SD">WIN SPORTS</channel>
+  <channel site="mi.tv" site_id="cl#zona-latina" lang="es" xmltv_id="ZonaLatina.cl@SD">Zona Latina</channel>
+</channels>
