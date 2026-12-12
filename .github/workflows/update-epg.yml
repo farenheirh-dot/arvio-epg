@@ -1,0 +1,50 @@
+name: Actualizar EPG
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 8 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar este repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Descargar iptv-org/epg
+        run: git clone --depth 1 https://github.com/iptv-org/epg.git epg
+
+      - name: Instalar dependencias de iptv-org
+        working-directory: epg
+        run: npm install
+
+      - name: Generar XMLTV
+        working-directory: epg
+        run: |
+          mkdir -p ../public
+          npm run grab --- --channels=../custom.channels.xml --output=../public/guide.xml --gzip=../public/guide.xml.gz
+
+      - name: Comprobar archivos generados
+        run: |
+          test -s public/guide.xml
+          test -s public/guide.xml.gz
+
+      - name: Guardar la guía en GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/guide.xml public/guide.xml.gz
+          if git diff --cached --quiet; then
+            echo "La guía no tuvo cambios."
+          else
+            git commit -m "Actualizar guía XMLTV"
+            git push
+          fi
